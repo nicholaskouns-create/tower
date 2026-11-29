@@ -1,33 +1,43 @@
-# E₄₇ Φ₄ · complete QSP / LCU circuit cross-reference
+# E₄₇ Φ₄ · quantum circuit cross-repository packet
 
-Canonical shared result (E0 exact algebra, E1 locally executed NumPy certificate, 14/14 PASS):
+**Shared new result, sourced from E47-Kartekeya.** Exact finite algebra (E0) and locally executed NumPy 125D/250D/500D simulation (E1), 14/14 checks, executed November 21, 2026. This repository does not claim an independent replay.
 
-Q₄(s) = 1 − 2176s²/353 + 2048s⁴/353
+### Exact factorization
 
-P(s) = Q₄(s) + 272is²/353
+Q₄(s) = 1 − (2176/353)s² + (2048/353)s⁴.
 
-R(s) = s(2048s² − 1152 + 16i√817)/353
+P(s) = Q₄(s) + (272i/353)s².
 
-|P(s)|² + (1−s²)|R(s)|² = 1.
+R(s) = s(2048s² − 1152 + 16i√817)/353.
 
-Φ₄ ≈ (0, 0.618892044578, 0.439842582816, −0.179049461762, 0) radians.
+|P(s)|² + (1−s²)|R(s)|² = 1 for real s.
 
-A = |(C−6I)(C−30I)|/432 on V₂⊗³ (125D).
+Φ₄ ≈ (0, 0.618892044578, 0.439842582816, −0.179049461762, 0) rad.
 
-U₂₅₀ = Z(φ₀)W(A)Z(φ₁)W(A)Z(φ₂)W(A)Z(φ₃)W(A)Z(φ₄), with W(A) = [[A,i√(I−A²)],[i√(I−A²),A]].
+### Circuit and selected block
 
-V₅₀₀ = (H⊗I₂₅₀)diag(U₂₅₀,U₂₅₀†)(H⊗I₂₅₀).
+A = |(C−6I)(C−30I)|/432 on H = V₂⊗³, dim H=125.
 
-⟨00|V₅₀₀|00⟩ = Q₄(A), and ‖Q₄(A)−P₄₇‖₂ = 225/353.
+W₂₅₀(A) = [[A,i√(I−A²)],[i√(I−A²),A]].
 
-The principal block is postselected; no hardware run, physical resource-count proof, or independent current-repository matrix replay is asserted.
+U₂₅₀ = Z(φ₀)WZ(φ₁)WZ(φ₂)WZ(φ₃)WZ(φ₄).
 
-## Source and run
+V₅₀₀ = (H₂⊗I₂₅₀) diag(U₂₅₀,U₂₅₀†) (H₂⊗I₂₅₀).
 
-- [Interactive full 250D and 500D circuit](https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/qsvt-phi4-circuit/)
-- [Full-screen embedded circuit](https://nicholaskouns-create.github.io/qsvt-phi4/)
-- [First-principles proof](https://github.com/nicholaskouns-create/E47-Kartekeya/blob/main/research/e47/qsp_phi4/README.md)
-- [Full product-basis CG Python certificate](https://github.com/nicholaskouns-create/E47-Kartekeya/blob/main/research/e47/qsp_phi4/e47_phi4_cg_lcu_certificate.py)
-- [JSON numeric receipt](https://github.com/nicholaskouns-create/E47-Kartekeya/blob/main/research/e47/qsp_phi4/e47_phi4_cg_lcu_receipt.json)
+⟨0_LCU,0_signal|V₅₀₀|0_LCU,0_signal⟩ = Q₄(A).
 
-**Scope for this repository:** The n=2 filter is an instance of Chebyshev minimax synthesis; other degrees need their own QSP phases and certificates.
+‖Q₄(A)−P₄₇‖₂ = 225/353.
+
+The selected block is postselected, not an automatically deterministic quantum channel. The 500D block construction does not certify a native 9-qubit gate decomposition, physical device execution, or a computational speedup.
+
+### Canonical independent sources
+
+- [Interactive full circuit](https://nicholaskouns-create.github.io/E47-Kartekeya/interfaces/qsvt-phi4-circuit/)
+- [Full-screen Mathematical City embed](https://nicholaskouns-create.github.io/qsvt-phi4/)
+- [Complete derivation](https://github.com/nicholaskouns-create/E47-Kartekeya/blob/main/research/e47/qsp_phi4/README.md)
+- [Executable NumPy certificate](https://github.com/nicholaskouns-create/E47-Kartekeya/blob/main/research/e47/qsp_phi4/e47_phi4_cg_lcu_certificate.py)
+- [Machine-readable receipt](https://github.com/nicholaskouns-create/E47-Kartekeya/blob/main/research/e47/qsp_phi4/e47_phi4_cg_lcu_receipt.json)
+
+### Local application boundary
+
+The n=2 filter is an instance of Chebyshev minimax synthesis; other degrees need their own QSP phases and certificates.
