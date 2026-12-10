@@ -24,11 +24,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fill missing share metadata in published copy
+        run: |
+          pip install Pillow
+          python scripts/share_metadata.py --root '.' --base 'https://nicholaskouns-create.github.io/tower/'
       - name: Stamp the deploy commit (run records pin local experiments to it)
         run: |
           printf '{"commit":"%s","ref":"%s","built_at":"%s","publisher":"actions-deploy-pages"}\n' "$GITHUB_SHA" "$GITHUB_REF_NAME" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > build.json
           mkdir -p _site
           cp -r index.html css js experiments build.json README.md og.jpg fibonacci-og.jpg _site/
+          if [ -d assets/share ]; then mkdir -p _site/assets; cp -r assets/share _site/assets/; fi
           touch _site/.nojekyll
 
       - uses: actions/configure-pages@v5
