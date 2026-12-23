@@ -2,7 +2,9 @@
 
 # E47-Tower
 
-> **Current license:** [All Rights Reserved](LICENSE) for owned original material. No new reuse permission. Earlier licenses and third-party/public-domain rights remain unaffected.
+> **Current license:** [All Rights Reserved](LICENSE) for owned original material. No new reuse permission, except for the proof files. Earlier licenses and third-party/public-domain rights remain unaffected.
+>
+> **Proof files are open:** the Lean and Coq proofs here are licensed under [Apache 2.0](LICENSE-PROOFS). Use them, share them and build on them.
 
 
 **A working research environment for the Fibonacci–Lucas tower of E47.** Browse the source, run it, compare runs, replay them, and take the receipts with you, all on one static page. Python runs in your browser through [Pyodide](https://pyodide.org). Nothing is uploaded and you don't need an account.
