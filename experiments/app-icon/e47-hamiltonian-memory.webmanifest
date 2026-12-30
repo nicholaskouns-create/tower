@@ -1,0 +1,29 @@
+{
+  "name": "E47 | Hamiltonian Contraction and Quantum Memory",
+  "short_name": "H-Memory",
+  "start_url": "../e47-hamiltonian-memory.html",
+  "scope": "../e47-hamiltonian-memory.html",
+  "display": "standalone",
+  "background_color": "#103b3c",
+  "theme_color": "#103b3c",
+  "icons": [
+    {
+      "src": "e47-hamiltonian-memory-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "e47-hamiltonian-memory-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "e47-hamiltonian-memory-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
